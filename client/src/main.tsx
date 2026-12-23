@@ -7,6 +7,7 @@ import '@fontsource/do-hyeon';
 import './styles.css';
 
 // 참가자 폰이 3D 엔진까지 내려받지 않도록 화면별로 나눈다
+const Home = lazy(() => import('./pages/Home'));
 const Host = lazy(() => import('./pages/Host'));
 const Setting = lazy(() => import('./pages/Setting'));
 const Join = lazy(() => import('./pages/Join'));
@@ -20,7 +21,8 @@ function App() {
   if (path === '/setting') return <Setting />;
   if (path === '/remote') return <Remote />;
   if (path === '/admin') return <Admin />;
-  return <Host />;
+  if (path === '/host') return <Host />;
+  return <Home />;
 }
 
 createRoot(document.getElementById('root')!).render(

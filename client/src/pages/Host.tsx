@@ -313,6 +313,7 @@ function Party({ settings }: { settings: PartySettings }) {
         <RemoteHint />
         <button data-remote="off" onClick={() => void (document.fullscreenElement ? document.exitFullscreen() : document.documentElement.requestFullscreen())}>전체 화면</button>
         <a href="/setting">꾸미기</a>
+        <a href="/" data-remote="off">처음으로</a>
       </nav>
       {toast && <div className="toast" role="alert">{toast}</div>}
     </main>

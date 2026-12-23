@@ -840,3 +840,26 @@ input:not([type]), input[inputmode], select { border-radius: var(--r-pill) !impo
   .balloon { animation-duration: 40s !important; }
   .balloon-card, .photo-guest.up { animation: none; }
 }
+
+/* ───────── 첫 화면 (방 만들기) ───────── */
+.landing { min-height: 100dvh; background: var(--scene); color: var(--ink); display: grid; align-content: center; justify-items: center; gap: 2.2rem; padding: 3rem 1.2rem; }
+.landing-top { text-align: center; display: grid; gap: .6rem; }
+.landing-top h1 { font: var(--display-weight) clamp(2.6rem, 8vw, 5rem)/1 var(--display); color: var(--ink); -webkit-text-stroke: .12em #fff; paint-order: stroke fill; }
+.landing-top p { font-size: clamp(1rem, 2.4vw, 1.25rem); color: var(--sub); }
+.landing-card { width: min(46rem, 100%); background: #fff; border: var(--bd, 0); border-radius: var(--r-card); box-shadow: var(--sh-card); padding: 1.6rem; display: flex; gap: 1.6rem; align-items: center; flex-wrap: wrap; justify-content: center; }
+.landing-baby { width: 11rem; aspect-ratio: 4 / 5; border-radius: 1.4rem; overflow: hidden; background: var(--sky); display: grid; place-items: center; flex: none; }
+.landing-baby img { width: 100%; height: 100%; object-fit: cover; }
+.landing-baby span { font-size: 5rem; }
+.landing-main { flex: 1; min-width: 16rem; display: grid; gap: .7rem; }
+.landing-main h2 { font: var(--display-weight) clamp(1.5rem, 4vw, 2.2rem)/1.2 var(--display); }
+.landing-main .btn { text-align: center; text-decoration: none; }
+.landing-go { font-size: 1.6rem; min-height: 4.4rem; }
+.landing-steps { list-style: none; padding: 0; display: grid; grid-template-columns: repeat(3, minmax(0, 13rem)); gap: 1rem; counter-reset: step; }
+.landing-steps li { background: rgba(255, 255, 255, .85); border-radius: var(--r-pill); padding: .9rem 1rem; display: grid; gap: .25rem; text-align: center; counter-increment: step; }
+.landing-steps b { font: var(--display-weight) 1.15rem var(--display); }
+.landing-steps b::before { content: counter(step) '. '; color: var(--accent); }
+.landing-steps span { font-size: .9rem; color: var(--sub); }
+.landing-join { display: grid; gap: .5rem; justify-items: center; text-align: center; color: var(--sub); }
+.landing-join .row { display: flex; gap: .5rem; }
+.landing-join input { width: 8rem; font: var(--display-weight) 1.6rem var(--display); text-align: center; letter-spacing: .2em; padding: .5rem; border: 2px solid var(--line); border-radius: 1rem; background: #fff; color: var(--ink); }
+@media (max-width: 640px) { .landing-steps { grid-template-columns: 1fr; width: 100%; } }

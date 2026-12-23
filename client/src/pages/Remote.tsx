@@ -89,7 +89,7 @@ export default function Remote() {
           </>
         : <div className="remote-empty">
             <h1>{state === 'wait' ? '사회자 화면을 기다리고 있어요' : '연결하는 중'}</h1>
-            <p>같은 PC에서 메인 화면을 열면 여기에 버튼이 나와요. 이 화면은 켜 둔 채로 두면 돼요.</p>
+            <p>같은 PC에서 방을 만들면 여기에 버튼이 나와요. 이 화면은 켜 둔 채로 두면 돼요.</p>
           </div>}
       <p className="remote-hint">소리가 나려면 잔치 시작 전에 사회자 PC 화면을 한 번 눌러 두세요.</p>
     </main>

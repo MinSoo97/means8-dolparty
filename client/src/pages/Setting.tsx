@@ -74,7 +74,7 @@ export default function Setting() {
             }} />
           </label>
           <button className="btn quiet" onClick={() => setAsking(true)}>초기화</button>
-          <a className="btn main" href="/">메인 화면 보기</a>
+          <a className="btn main" href="/host">진행 화면 보기</a>
         </div>
       </header>
 
@@ -385,8 +385,8 @@ function RemoteSetup() {
     <div className="remote-setup">
       <div className="qr" dangerouslySetInnerHTML={{ __html: qr }} />
       <div>
-        <p>사회자 폰 카메라로 찍어 두면, 메인 화면이 열리는 순간 폰에 진행 버튼이 나와요. 게임 선택, 다음 문제, 정답 공개, 사진 찍기까지 폰으로 할 수 있어요.</p>
-        <p className="hint">이 PC의 메인 화면과 짝이 맞는 주소예요. 다른 사람에게 보여 주지 마세요.</p>
+        <p>사회자 폰 카메라로 찍어 두면, 이 PC에서 방을 만드는 순간 폰에 진행 버튼이 나와요. 게임 선택, 다음 문제, 정답 공개, 사진 찍기까지 폰으로 할 수 있어요.</p>
+        <p className="hint">이 PC의 진행 화면과 짝이 맞는 주소예요. 다른 사람에게 보여 주지 마세요.</p>
         <div className="row">
           <a className="btn quiet" href={url} target="_blank" rel="noreferrer">리모컨 열기</a>
           <button type="button" className="btn quiet" onClick={() => void copy()}>{copied ? '복사했어요' : '주소 복사'}</button>
